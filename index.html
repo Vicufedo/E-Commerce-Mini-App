@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Commerce</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- <link rel="stylesheet" href="bootstrap.css"> -->
+    <link rel="stylesheet" href="bootstrap.js">
+</head>
+
+<body>
+    <div class="all" align="center">
+        <h1>E-COMMERCE</h1>
+        <p style="display: none" id="errorMsg" class="bg-danger">Heeeiiiiiii there, fill in the input please!!!</p>
+        <input type="text" id="item" placeholder="         Enter Item">
+        <button id="bt1" onclick="addItem()">Add To Cart</button>
+        
+        <div id="show"></div>   
+
+        <div class="btn">
+            <button onclick="deleteFirstItem()"
+                style="background-color: rgb(255, 0, 0); border: none; color: white; border-radius: 5px; padding: 7px;">Delete
+                First Item</button>
+            <button onclick="deleteLastItem()"
+                style="background-color: rgb(255, 0, 0); border: none; color: white; border-radius: 5px; padding: 7px;">Delete
+                Last Item</button>
+            <button onclick="deleteAnyItem()"
+                style="background-color: rgb(255, 0, 0); border: none; color: white; border-radius: 5px; padding: 7px;">Delete
+                any
+                Item</button>
+            <button onclick="editItem()"
+                style="background-color:rgb(48, 51, 243); border: none; color: white; border-radius: 5px; padding: 7px;">Edit
+                Item</button>
+            <button onclick="addItemToStart()"
+                style="background-color:rgb(56, 99, 7); border: none; color: white; border-radius: 5px; padding: 7px;">Add
+                Item to
+                Start</button>
+            <button onclick="deleteAllItem()"
+                style="background-color: rgb(255, 0, 0); border: none; color: white; border-radius: 5px; padding: 7px;">Delete
+                All
+                Item</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
